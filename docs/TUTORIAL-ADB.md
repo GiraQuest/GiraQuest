@@ -1,87 +1,88 @@
-# Guía paso a paso: Activar el Optimizador ADB en Meta Quest (sin PC)
+# Step-by-Step Guide: Enable the ADB Quest Optimizer (No PC Needed)
 
-> **Solo tienes que hacer este emparejamiento UNA única vez**, directamente desde tus gafas Meta Quest (sin cables ni ordenador).  
-> Si además activas **«Inhabilitar tiempo de espera de autorización adb»** en el paso 8, el permiso no caducará con el paso de los días.
-
----
-
-## Paso 1 — Abrir el asistente del Optimizador
-Abre GiraQuest, entra en la pestaña **Optimizador** (en la barra inferior) y pulsa el botón **«Configurar motor»** arriba a la derecha.
-
-![Paso 1 — Abrir asistente](tutorial/01-abrir-asistente.jpg)
+> **You only need to pair ADB ONCE**, directly from your Meta Quest headset (no PC, no cables).  
+> If you also enable **Disable adb authorization timeout** in Step 8, the authorization will not expire over time.  
+> *(Note: the screenshots below show the Spanish Quest UI — each step lists the English label first and the screenshot label in parentheses where helpful.)*
 
 ---
 
-## Paso 2 — Conceder ventana flotante y abrir Ajustes
-Dentro del asistente verás dos pasos iniciales:
-1. Si el **Paso 1** aparece como *Pendiente*, pulsa **«Conceder ventana flotante»** y activa el permiso para **GiraQuest** *(esto permite mostrar el aviso flotante al aplicar perfiles y la caja flotante para escribir el código sin salir de Ajustes)*.
-2. En el **Paso 2**, pulsa **«Abrir emparejamiento y Ajustes»**.
+## Step 1 — Open the Optimizer Setup Wizard
+Open GiraQuest, go to the **Optimizer** tab (bottom navigation bar), and tap **Configure engine** *(«Configurar motor»)* in the top right.
 
-![Paso 2 — Ventana flotante y acceso a Ajustes](tutorial/02-asistente-pasos-1-y-2.jpg)
+![Step 1 — Open setup wizard](tutorial/01-abrir-asistente.jpg)
 
 ---
 
-## Paso 3 — Entrar en Ajustes de Android
-Si Meta Quest te abre primero la ficha de *Información de la aplicación* en lugar de ir directo a Ajustes, simplemente pulsa **«Abrir»**.
+## Step 2 — Grant Floating Window & Open Settings
+Inside the wizard you will see two initial steps:
+1. If **Step 1** shows *Pending*, tap **Grant floating window** *(«Conceder ventana flotante»)* and allow **Display over other apps** for GiraQuest *(needed for the floating profile HUD and the floating pairing input box)*.
+2. In **Step 2**, tap **Open pairing & Settings** *(«Abrir emparejamiento y Ajustes»)*.
 
-![Paso 3 — Pulsar Abrir en Ajustes](tutorial/03-pulsar-abrir-ajustes.jpg)
-
----
-
-## Paso 4 — Ir a «Información sobre las gafas»
-En la pantalla principal de Ajustes de Android, baja hasta el final y pulsa **«Información sobre las gafas»**.  
-*(Fíjate también en la opción **«Sistema»**, justo encima, porque volverás ahí en el paso 6).*
-
-![Paso 4 — Ajustes e Información sobre las gafas](tutorial/04-ajustes-info-y-sistema.jpg)
+![Step 2 — Floating window and Settings shortcut](tutorial/02-asistente-pasos-1-y-2.jpg)
 
 ---
 
-## Paso 5 y 6 — Activar las Opciones para desarrolladores
-1. Baja hasta el final de *Información sobre las gafas* y toca **7 veces seguidas** sobre **«Número de compilación»** hasta que aparezca el mensaje *«¡Ya eres desarrollador!»*.
-2. Pulsa la flecha **`←`** (arriba a la izquierda) para volver a Ajustes y entra ahora en **«Sistema»**.
+## Step 3 — Enter Android Settings
+If Meta Quest opens the *App info* page instead of going straight into Settings, simply tap **Open** *(«Abrir»)*.
 
-![Paso 5 — Número de compilación 7 veces](tutorial/05-numero-compilacion-7-veces.jpg)
-
----
-
-## Paso 7 — Abrir «Opciones para desarrolladores»
-Dentro de **Sistema**, baja hasta la parte inferior y pulsa **«Opciones para desarrolladores»**.
-
-![Paso 7 — Sistema y Opciones para desarrolladores](tutorial/06-sistema-opciones-desarrollador.jpg)
+![Step 3 — Tap Open](tutorial/03-pulsar-abrir-ajustes.jpg)
 
 ---
 
-## Paso 8 y 9 — Activar Depuración inalámbrica y evitar que caduque
-1. Activa el interruptor **«Depuración inalámbrica»**.
-2. *(Muy recomendado)* Activa también **«Inhabilitar tiempo de espera de autorización adb»** para que Quest no revoque la autorización tras varios días o reinicios.
-3. Ahora pulsa **encima del TEXTO «Depuración inalámbrica»** (no solo en el interruptor) para entrar en su menú interno.
+## Step 4 — Go to «About headset»
+On the main Android Settings screen, scroll all the way down and tap **About headset** *(«Información sobre las gafas»)*.  
+*(Notice **System** / «Sistema» right above it — you will return to tap it in Step 6).*
 
-![Paso 8 y 9 — Depuración inalámbrica y espera ADB](tutorial/07-depuracion-inalambrica-y-adb.jpg)
-
----
-
-## Paso 10 — Generar el código de emparejamiento
-Dentro del menú de *Depuración inalámbrica*, pulsa **«Emparejar dispositivo con código de sincronización»**.
-
-![Paso 10 — Emparejar con código de sincronización](tutorial/08-emparejar-con-codigo.jpg)
+![Step 4 — Settings: About headset & System](tutorial/04-ajustes-info-y-sistema.jpg)
 
 ---
 
-## Paso 11 y 12 — Introducir el código de 6 dígitos en GiraQuest
-1. **No cierres** la ventanita emergente con el código de 6 dígitos (en el ejemplo: `454347`). Si la cierras, el código deja de ser válido.
-   - **Truco:** si al volver a GiraQuest se cerrara la ventana del código, pulsa el botón **«Caja flotante»** dentro del asistente *antes* de abrir Ajustes; así tendrás una ventanita flotante encima de Ajustes para escribir el código sin cambiar de pantalla.
-2. Escribe los **6 dígitos** en **«Código 6 dígitos»** y pulsa **«Emparejar»**.
+## Step 5 & 6 — Enable Developer Options
+1. Scroll to the bottom of *About headset* and tap **Build number** *(«Número de compilación»)* **7 times in a row** until you see *"You are now a developer!"*.
+2. Tap the **`←`** back arrow (top left) to return to Settings, then open **System** *(«Sistema»)*.
 
-![Paso 11 y 12 — Introducir código y emparejar](tutorial/09-introducir-codigo-y-emparejar.jpg)
+![Step 5 — Tap Build number 7 times](tutorial/05-numero-compilacion-7-veces.jpg)
 
 ---
 
-## ¡Listo! ¿Qué puedes hacer ahora?
+## Step 7 — Open «Developer options»
+Inside **System**, scroll down and tap **Developer options** *(«Opciones para desarrolladores»)*.
 
-<img src="images/mascot-help.png" alt="GiraQuest ayuda" width="180" align="right" />
+![Step 7 — System & Developer options](tutorial/06-sistema-opciones-desarrollador.jpg)
 
-- **Perfiles por juego:** crea perfiles con resolución, Hz, CPU, GPU, FFR, AppSW, DRS y nitidez a medida, con 4 ranuras rápidas (`#1`–`#4`) por juego.
-- **Autodetección al abrir cualquier juego:** activa el servicio de accesibilidad desde el propio Optimizador para que, incluso al abrir un juego desde el menú de Meta Quest, se aplique su perfil automáticamente con **notificación flotante en el visor y confirmación por voz** — y al salir del juego, GiraQuest limpia los ajustes para no afectar al resto del sistema.
-- **Problemas frecuentes:**
-  - *«ADB local no conectado» tras reiniciar las gafas:* vuelve a activar **Depuración inalámbrica** en Opciones para desarrolladores (el permiso ya quedó guardado si activaste *Inhabilitar tiempo de espera*).
-  - *No sale la notificación flotante sobre los juegos:* comprueba que **Mostrar sobre otras apps** (ventana flotante) esté concedido para GiraQuest.
+---
+
+## Step 8 & 9 — Enable Wireless Debugging & Prevent Expiry
+1. Turn on the **Wireless debugging** *(«Depuración inalámbrica»)* switch.
+2. *(Recommended)* Turn on **Disable adb authorization timeout** *(«Inhabilitar tiempo de espera de autorización adb»)* so Quest won't revoke ADB authorization after reboots or several days.
+3. Now tap directly **on the TEXT «Wireless debugging»** (not just the toggle) to open its sub-menu.
+
+![Step 8 & 9 — Wireless debugging & ADB timeout](tutorial/07-depuracion-inalambrica-y-adb.jpg)
+
+---
+
+## Step 10 — Generate a Pairing Code
+Inside the *Wireless debugging* menu, tap **Pair device with pairing code** *(«Emparejar dispositivo con código de sincronización»)*.
+
+![Step 10 — Pair device with pairing code](tutorial/08-emparejar-con-codigo.jpg)
+
+---
+
+## Step 11 & 12 — Enter the 6-Digit Code in GiraQuest
+1. **Do NOT close** the popup showing the 6-digit code (e.g. `454347`). Closing it invalidates the code.
+   - **Pro tip:** if switching back to GiraQuest closes the code dialog, tap **Floating box** *(«Caja flotante»)* inside the GiraQuest wizard *before* opening Settings — this keeps a small floating input box over Settings so you can enter the code without leaving the screen.
+2. Type the **6 digits** into **6-digit code** *(«Código 6 dígitos»)* and tap **Pair** *(«Emparejar»)*.
+
+![Step 11 & 12 — Enter pairing code & pair](tutorial/09-introducir-codigo-y-emparejar.jpg)
+
+---
+
+## All Done! What You Can Do Next
+
+<img src="images/mascot-help.png" alt="GiraQuest Help Mascot" width="180" align="right" />
+
+- **Per-Game Profiles:** create custom profiles for Resolution, Hz, CPU, GPU, FFR, AppSW, DRS, and Edge Sharpening, with **4 quick slots (`#1`–`#4`)** per game.
+- **Auto-Detection Outside GiraQuest:** enable the Accessibility Service inside the Optimizer tab so that launching any configured game — even from the standard Meta Quest home menu — automatically applies its profile, shows a **floating HUD overlay + voice cue**, and **resets properties when you exit the game**.
+- **Troubleshooting:**
+  - *"Local ADB disconnected" after rebooting the headset:* simply toggle **Wireless debugging** back on in *Developer options* (no need to re-pair with a code).
+  - *Floating HUD doesn't appear over games:* verify that **Display over other apps** is granted to GiraQuest.

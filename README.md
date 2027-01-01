@@ -2,164 +2,161 @@
 
 # GiraQuest
 
-**Instala apps y optimiza tus Meta Quest 2, Quest 3, Quest 3S y Quest Pro — todo desde las propias gafas, sin PC.**  
-*(Install apps and optimize your Meta Quest 2, 3, 3S & Pro — standalone on the headset, no PC needed.)*
+**Install apps and optimize performance on your Meta Quest 2, Quest 3, Quest 3S, and Quest Pro — completely standalone, no PC needed.**
 
-> **[Descargar última versión (v0.1.54)](https://github.com/GiraQuest/GiraQuest/releases/latest)** · **[Ir al Tutorial ADB paso a paso](#-tutorial-r%C3%A1pido-activar-el-optimizador-adb-sin-pc)** · **[English summary](#-english-summary)**
+> **[Download Latest Release (v0.1.54)](https://github.com/GiraQuest/GiraQuest/releases/latest)** · **[Step-by-Step ADB Setup Tutorial](#-quick-tutorial-enable-the-adb-optimizer-no-pc)**
 
 ---
 
 ## Trailer
 
-[![Ver el tráiler de GiraQuest](https://img.youtube.com/vi/ca0cfp7k2qA/hqdefault.jpg)](https://youtube.com/shorts/ca0cfp7k2qA)
+[![Watch the GiraQuest trailer](https://img.youtube.com/vi/ca0cfp7k2qA/hqdefault.jpg)](https://youtube.com/shorts/ca0cfp7k2qA)
 
 ---
 
-## ✨ Novedades destacadas en v0.1.54
+## ✨ What's New in v0.1.54
 
 <img src="docs/images/mascot-fly.png" alt="GiraQuest Mascot" width="190" align="right" />
 
-### 🎨 Nueva estética y logotipo
-- Rediseño visual de la aplicación con **nueva mascota e identidad gráfica de GiraQuest** (logotipo, banner y pantallas renovadas).
+### 🎨 New Look, Logo & Mascot
+- Fresh visual overhaul featuring **GiraQuest's brand-new logo, banner, and official VR mascot** across the app.
 
-### ⚡ Nueva pestaña: Optimizador Quest (sin PC)
-Ajusta el rendimiento y la calidad visual de cada juego directamente desde el visor, con compatibilidad nativa para **Meta Quest 2, Meta Quest 3, Meta Quest 3S y Meta Quest Pro**:
-- **Perfiles por juego con 4 ranuras rápidas (`#1`–`#4`):** guarda distintas configuraciones por título (por ejemplo: *Calidad*, *120 Hz*, *Batería*) y cámbialas con un toque.
-- **8 parámetros de ajuste con guía integrada (`? Guía`):**
-  - **Res (Resolución):** escala el renderizado por encima o por debajo de la resolución nativa.
-  - **Hz (Refresco):** fuerza `72`, `80`, `90` o `120 Hz`.
-  - **CPU / GPU:** ajusta el nivel de frecuencia de procesador y gráfica.
-  - **FFR (Fixed Foveated Rendering):** reduce el detalle en los bordes de la lente (`Off / Low / Med / High / Top` y modo dinámico) para ganar FPS.
-  - **AppSW (Application SpaceWarp):** interpolación de fotogramas para duplicar la fluidez percibida en juegos exigentes.
-  - **DRS (Dynamic Resolution Scaling):** ajuste dinámico de resolución para evitar tirones.
-  - **Nitidez (Edge Sharpening):** filtro de nitidez (`Off / Normal / Calidad`) para mejorar la claridad de imagen.
-- **Autodetección inteligente dentro y fuera de GiraQuest:**
-  - Al lanzar un juego configurado *(tanto desde GiraQuest como desde el menú normal de Quest)*, GiraQuest aplica su perfil automáticamente, muestra una **notificación emergente flotante en el visor** con los parámetros activos y reproduce un **aviso de voz**.
-  - Al cerrar o salir del juego, **restablece automáticamente las propiedades** para no dejar cambios residuales en otros juegos o en el menú.
-- **Ajustes globales del sistema y utilidades:**
-  - Control rápido de **OVR Metrics Tool** (comprobar estado, abrir o instalar desde la tienda).
-  - Pausa rápida del **Guardian** y control del **sensor de proximidad**.
-  - **Captura de vídeo avanzada** (ojo de captura, resolución, FPS y bitrate en Mbps).
-  - **Asistente y terminal ADB inalámbrico integrado** (emparejamiento en 1 minuto desde las propias gafas, sin ordenador).
-
----
-
-## 📦 Qué hace GiraQuest (Instalador y Gestor todo en uno)
-
-- **Instalación directa de APK** desde las propias gafas con diálogo de confirmación y espacio libre estimado.
-- **Colocación automática de carpetas OBB / datos** (`Android/obb` y `Android/data`) sin necesidad de PC ni cables.
-- **Explorador de archivos integrado:** navega, copia, mueve, renombra y borra archivos (con soporte para almacenamiento y permisos Quest).
-- **Gestor de descargas y extracción 7z nativo** con barra de progreso y reanudación.
-- **Lista de apps instaladas** con origen, estado de OBB, desinstalación y aviso de **actualizaciones disponibles**.
-- **Repositorios opcionales (versión limpia `NoRepo`):** la app viene vacía por defecto; puedes añadir tus propios repositorios manualmente desde *Biblioteca* o *Ajustes* (URL de `repo.json`, JSON o espejo compatible).
-- **20 idiomas disponibles:** Español, Inglés, Árabe, Alemán, Francés, Hindi, Indonesio, Italiano, Japonés, Coreano, Neerlandés, Polaco, Portugués, Ruso, Tailandés, Turco, Ucraniano, Vietnamita, Chino simplificado y Chino tradicional.
+### ⚡ New Tab: Standalone Quest Optimizer (No PC Required)
+Tune graphics, refresh rate, and performance per game directly inside your headset, with native presets for **Meta Quest 2, Meta Quest 3, Meta Quest 3S, and Meta Quest Pro**:
+- **Per-Game Profiles with 4 Quick Slots (`#1`–`#4`):** save multiple presets per game (e.g., *Crisp Visuals*, *120 Hz Smooth*, *Battery Saver*) and switch them with one tap.
+- **8 Tuning Settings with Built-in `? Guide`:**
+  - **Res (Resolution):** scale eye-buffer rendering above or below native resolution.
+  - **Hz (Refresh Rate):** force `72`, `80`, `90`, or `120 Hz`.
+  - **CPU / GPU:** fine-tune processor and graphics clock levels.
+  - **FFR (Fixed Foveated Rendering):** reduce peripheral rendering detail (`Off / Low / Med / High / Top` + Dynamic FFR) to boost frame rates.
+  - **AppSW (Application SpaceWarp):** enable frame interpolation to double perceived smoothness in demanding games.
+  - **DRS (Dynamic Resolution Scaling):** dynamically adjust resolution to prevent frame drops.
+  - **Edge Sharpening:** sharpen image clarity (`Off / Normal / Quality`).
+- **Smart Auto-Detection Inside & Outside GiraQuest:**
+  - Launching a configured game *(either from GiraQuest or directly from the Meta Quest home library)* automatically applies its profile, displays a **floating heads-up notification** inside VR with active settings, and plays a **voice confirmation cue**.
+  - Exiting/closing the game **automatically cleans up and resets properties** so other games and the Quest home UI are unaffected.
+- **Global System Tweaks & Utilities:**
+  - **OVR Metrics Tool** quick status check, launcher, and store shortcut.
+  - Quick **Guardian pause** and **proximity sensor** toggles.
+  - **Advanced Video Capture settings** (eye capture, resolution, FPS, and bitrate in Mbps).
+  - **Built-in Wireless ADB Terminal & 1-Minute Pairing Wizard** directly on the headset.
 
 ---
 
-## 📲 Instalación rápida
+## 📦 Core Features (All-in-One Installer & File Manager)
 
-1. Descarga **`GiraQuest-NoRepo-Optimizer-0.1.54.apk`** desde [Releases](https://github.com/GiraQuest/GiraQuest/releases/latest).
-2. Instálala en tus Meta Quest *(requiere Modo Desarrollador activado)*.
-3. Abre **GiraQuest** y concede los permisos iniciales que solicita en el asistente de bienvenida (*Acceso a todos los archivos*, *Instalar apps desconocidas* y *Notificaciones*).
-4. *(Opcional)* Si quieres usar el **Optimizador**, sigue el tutorial ilustrado de abajo **una sola vez**.
-
----
-
-## 🛠️ Tutorial rápido: Activar el Optimizador ADB (sin PC)
-
-> Solo tienes que hacer este emparejamiento **una única vez** desde tus gafas. Si activas *Inhabilitar tiempo de espera de autorización adb*, el permiso no caduca.  
-> *(También disponible como guía independiente en [`docs/TUTORIAL-ADB.md`](docs/TUTORIAL-ADB.md)).*
-
-### Paso 1 — Abrir el asistente
-Entra en la pestaña **Optimizador** (abajo) y pulsa **«Configurar motor»** arriba a la derecha.
-
-![Paso 1 — Abrir asistente](docs/tutorial/01-abrir-asistente.jpg)
+- **Install APKs directly on your Quest** (with confirmation dialog and free-space check)
+- **Automatic OBB/data folder placement** (`Android/obb` and `Android/data`) — no PC, no cables
+- **Built-in file explorer:** browse, copy, move, rename, and delete files
+- **Download manager & native 7z extractor** with progress tracking and resume support
+- **Installed apps manager** with origin badges, OBB status, uninstall, and **update detection**
+- **Optional repositories (`NoRepo` clean build):** GiraQuest ships completely empty; you can optionally add your own repositories manually in *Library* or *Settings*
+- **20 languages:** English, Spanish, Arabic, German, French, Hindi, Indonesian, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Russian, Thai, Turkish, Ukrainian, Vietnamese, Chinese (Simplified), and Chinese (Traditional)
 
 ---
 
-### Paso 2 — Ventana flotante y acceso a Ajustes
-1. Si el **Paso 1** sale *Pendiente*, pulsa **«Conceder ventana flotante»** y actívalo para GiraQuest.
-2. En el **Paso 2**, pulsa **«Abrir emparejamiento y Ajustes»**.
+## 📲 Quick Install
 
-![Paso 2 — Pasos 1 y 2 del asistente](docs/tutorial/02-asistente-pasos-1-y-2.jpg)
-
----
-
-### Paso 3 — Entrar en Ajustes de Android
-Si Quest abre primero *Información de aplicación*, pulsa **«Abrir»**.
-
-![Paso 3 — Pulsar Abrir](docs/tutorial/03-pulsar-abrir-ajustes.jpg)
+1. Download **`GiraQuest-NoRepo-Optimizer-0.1.54.apk`** from the [Releases](https://github.com/GiraQuest/GiraQuest/releases/latest) page.
+2. Install it on your Meta Quest *(Developer Mode required)*.
+3. Open **GiraQuest** and grant the onboarding permissions (*All files access*, *Install unknown apps*, and *Notifications*).
+4. *(Optional)* To use the **Quest Optimizer**, complete the 1-time wireless ADB pairing tutorial below.
 
 ---
 
-### Paso 4 — Ir a «Información sobre las gafas»
-Baja hasta el final de Ajustes y entra en **«Información sobre las gafas»** *(recuerda que luego volverás aquí para entrar en **«Sistema»**)*.
+## 🛠️ Quick Tutorial: Enable the ADB Optimizer (No PC)
 
-![Paso 4 — Ajustes e Información sobre las gafas](docs/tutorial/04-ajustes-info-y-sistema.jpg)
+> You only need to do this **once** on your headset. If you enable *Disable adb authorization timeout* in Step 8, the authorization will not expire.  
+> *(Standalone guide also available at [`docs/TUTORIAL-ADB.md`](docs/TUTORIAL-ADB.md) — note that screenshots show the Spanish Quest UI, with English labels provided in each step.)*
 
----
+### Step 1 — Open the Setup Wizard
+Go to the **Optimizer** tab (bottom bar) and tap **Configure engine** *(«Configurar motor»)* in the top right.
 
-### Paso 5 y 6 — Activar Opciones para desarrolladores
-1. Baja hasta el final y toca **7 veces seguidas** en **«Número de compilación»** hasta ver *«¡Ya eres desarrollador!»*.
-2. Pulsa **`←`** arriba a la izquierda para volver a Ajustes y entra en **«Sistema»**.
-
-![Paso 5 — Número de compilación 7 veces](docs/tutorial/05-numero-compilacion-7-veces.jpg)
+![Step 1 — Open setup wizard](docs/tutorial/01-abrir-asistente.jpg)
 
 ---
 
-### Paso 7 — Abrir «Opciones para desarrolladores»
-Dentro de **Sistema**, baja y pulsa **«Opciones para desarrolladores»**.
+### Step 2 — Floating Window & Settings Shortcut
+1. If **Step 1** shows *Pending*, tap **Grant floating window** *(«Conceder ventana flotante»)* and allow **Display over other apps** for GiraQuest.
+2. In **Step 2**, tap **Open pairing & Settings** *(«Abrir emparejamiento y Ajustes»)*.
 
-![Paso 7 — Sistema y Opciones para desarrolladores](docs/tutorial/06-sistema-opciones-desarrollador.jpg)
-
----
-
-### Paso 8 y 9 — Activar Depuración inalámbrica y evitar caducidad
-1. Activa **«Depuración inalámbrica»**.
-2. *(Recomendado)* Activa **«Inhabilitar tiempo de espera de autorización adb»** para que no caduque con los reinicios o el paso de los días.
-3. Pulsa **encima del TEXTO «Depuración inalámbrica»** para abrir su menú interno.
-
-![Paso 8 y 9 — Depuración inalámbrica y espera ADB](docs/tutorial/07-depuracion-inalambrica-y-adb.jpg)
+![Step 2 — Steps 1 and 2 in the wizard](docs/tutorial/02-asistente-pasos-1-y-2.jpg)
 
 ---
 
-### Paso 10 — Generar código de sincronización
-Pulsa **«Emparejar dispositivo con código de sincronización»**.
+### Step 3 — Enter Android Settings
+If Quest opens *App info* first instead of Settings directly, tap **Open** *(«Abrir»)*.
 
-![Paso 10 — Emparejar con código](docs/tutorial/08-emparejar-con-codigo.jpg)
-
----
-
-### Paso 11 y 12 — Introducir el código de 6 dígitos en GiraQuest
-1. **No cierres** la ventana con el código de 6 dígitos (ej. `454347`).  
-   *(Truco: si al volver a GiraQuest se cerrara la ventana del código, pulsa **«Caja flotante»** en el asistente antes de abrir Ajustes para escribir el código en una ventanita flotante encima de Ajustes).*
-2. Escribe los 6 dígitos en **«Código 6 dígitos»** y pulsa **«Emparejar»**.
-
-![Paso 11 y 12 — Introducir código y emparejar](docs/tutorial/09-introducir-codigo-y-emparejar.jpg)
-
-¡Listo! Desde ese momento puedes optimizar cualquier juego, activar la autodetección con notificación emergente y voz, y gestionar tus ajustes de Quest sin tocar un PC.
+![Step 3 — Tap Open](docs/tutorial/03-pulsar-abrir-ajustes.jpg)
 
 ---
 
-## ❓ Consejos rápidos y solución de dudas
+### Step 4 — Go to «About headset»
+Scroll to the bottom of Android Settings and tap **About headset** *(«Información sobre las gafas» — you'll return here in Step 6 to open **System** / «Sistema»)*.
 
-<img src="docs/images/mascot-help.png" alt="GiraQuest ayuda" width="170" align="right" />
-
-- **No sale el aviso flotante sobre los juegos:** asegúrate de haber concedido a GiraQuest el permiso de *Mostrar sobre otras apps* (Paso 2) y de activar el *Servicio de Accesibilidad* desde la pestaña Optimizador.
-- **Al reiniciar las gafas el Optimizador pide ADB:** entra en *Ajustes → Sistema → Opciones para desarrolladores* y vuelve a activar el interruptor de *Depuración inalámbrica* (no hace falta volver a emparejar con código).
-- **Cómo añadir un repositorio opcional:** abre *Biblioteca* o *Ajustes → Añadir repositorio* y pega la URL de tu `repo.json` o los datos de tu repositorio compatible.
-- **Reportar un error o pedir mejoras:** abre un Issue en [GitHub Issues](https://github.com/GiraQuest/GiraQuest/issues).
+![Step 4 — Settings: About headset & System](docs/tutorial/04-ajustes-info-y-sistema.jpg)
 
 ---
 
-## 🌍 English Summary
+### Step 5 & 6 — Enable Developer Options
+1. Scroll down and tap **Build number** *(«Número de compilación»)* **7 times in a row** until *"You are now a developer!"* appears.
+2. Tap **`←`** (top left) to return to Settings, then open **System** *(«Sistema»)*.
 
-GiraQuest is a free, standalone APK/OBB installer, file manager, and **Quest Performance Optimizer** for **Meta Quest 2, 3, 3S, and Pro** — no PC required.
-- **v0.1.54 highlights:** Brand-new mascot & visual redesign, full standalone **Quest Optimizer** tab (per-game profiles with `#1–#4` slots, Resolution, Hz, CPU/GPU, FFR, AppSW, DRS, Edge Sharpening, auto-detection when launching any game with floating HUD + voice cue, automatic cleanup on exit, OVR Metrics integration, Guardian/Proximity toggles, video capture settings, and built-in wireless ADB pairing wizard), plus 20 languages.
-- **Free:** No payments, no ads, no account.
+![Step 5 — Tap Build number 7 times](docs/tutorial/05-numero-compilacion-7-veces.jpg)
 
 ---
 
-## ⚠️ Disclaimer
+### Step 7 — Open «Developer options»
+Inside **System**, scroll down and tap **Developer options** *(«Opciones para desarrolladores»)*.
+
+![Step 7 — System & Developer options](docs/tutorial/06-sistema-opciones-desarrollador.jpg)
+
+---
+
+### Step 8 & 9 — Enable Wireless Debugging & Prevent Expiry
+1. Toggle on **Wireless debugging** *(«Depuración inalámbrica»)*.
+2. *(Recommended)* Toggle on **Disable adb authorization timeout** *(«Inhabilitar tiempo de espera de autorización adb»)* so authorization survives reboots and days of inactivity.
+3. Tap **on the TEXT «Wireless debugging»** (not just the switch) to open its sub-menu.
+
+![Step 8 & 9 — Wireless debugging & ADB timeout](docs/tutorial/07-depuracion-inalambrica-y-adb.jpg)
+
+---
+
+### Step 10 — Generate a Pairing Code
+Tap **Pair device with pairing code** *(«Emparejar dispositivo con código de sincronización»)*.
+
+![Step 10 — Pair with pairing code](docs/tutorial/08-emparejar-con-codigo.jpg)
+
+---
+
+### Step 11 & 12 — Enter the 6-Digit Code in GiraQuest
+1. **Keep the popup open** showing the 6-digit code (e.g., `454347`).  
+   *(Tip: if switching back to GiraQuest closes the dialog, tap **Floating box** / «Caja flotante» inside the wizard before opening Settings to enter the code in a small overlay right over Settings).*
+2. Enter the 6 digits into **6-digit code** *(«Código 6 dígitos»)* and tap **Pair** *(«Emparejar»)*.
+
+![Step 11 & 12 — Enter code & pair](docs/tutorial/09-introducir-codigo-y-emparejar.jpg)
+
+All set! You can now optimize any game, enable auto-detection with floating VR HUD notifications and voice cues, and manage Quest system tweaks without touching a PC.
+
+---
+
+## ❓ Quick Tips & Troubleshooting
+
+<img src="docs/images/mascot-help.png" alt="GiraQuest Help Mascot" width="170" align="right" />
+
+- **Floating HUD doesn't show over games:** make sure **Display over other apps** is granted (Step 2) and enable the **Accessibility Service** from the Optimizer tab.
+- **ADB shows disconnected after rebooting the headset:** open *Settings → System → Developer options* and toggle **Wireless debugging** back on (no need to re-pair with a code).
+- **Adding an optional repository:** go to *Library* or *Settings → Add repository* and paste your `repo.json` URL or compatible repository details.
+- **Feedback & Bug Reports:** open an Issue at [GitHub Issues](https://github.com/GiraQuest/GiraQuest/issues).
+
+---
+
+## Free
+
+GiraQuest is free. No payments, no ads, no account.
+
+---
+
+## Disclaimer
 
 GiraQuest is a generic installation and optimization tool. It ships empty: no games, no content, no repositories included. Any repository you add is configured by you and is your responsibility. Only use content and sources you have the right to use, and respect copyright law in your country.
